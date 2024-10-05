@@ -1,0 +1,12 @@
+services:
+  model-compression:
+    image: model-compression
+    container_name: model-compression-container
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    volumes:
+      - .:/workspace
+    tty: true
+    stdin_open: true
+    command: "/bin/bash"
